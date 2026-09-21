@@ -4,8 +4,8 @@ Work is tracked as one issue per readiness area plus one per planned feature, gr
 ([issues](https://github.com/Arkomiko/SFM_C2UI/issues) · [milestones](https://github.com/Arkomiko/SFM_C2UI/milestones)).
 
 **Next**
-- The map's look: skybox, water, prop_dynamic, light gobo textures, `$bumpmap` and `$envmap`, shadows from session lights.
-- Export: image sequences and video.
+- The map's look: water, prop_dynamic, light gobo textures, `$bumpmap` and `$envmap`, shadows from session lights.
+- Sound in exported movies.
 - `.c2plg` plugins and the marketplace client in `Tools/Market Load`; then themes and workspaces.
 - Sound on the timeline, particles, wrinkle maps, motion-editor presets and layers, tangents in the graph editor.
 
@@ -51,7 +51,7 @@ Maps and Source shading as SFM renders them: lightmaps, world lights, skybox, sh
 
 Rendering to image sequences and video.
 
-- ⬜ planned Rendering to image and video — [#18](https://github.com/Arkomiko/SFM_C2UI/issues/18)
+- 🟡 in progress Rendering to image and video — [#18](https://github.com/Arkomiko/SFM_C2UI/issues/18)
 
 ## Plugins and the marketplace
 

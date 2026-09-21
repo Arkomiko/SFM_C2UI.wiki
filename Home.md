@@ -6,7 +6,7 @@ them with its own engine. `sfm.exe` is never launched, and everything a session 
 
 | | |
 |---|---|
-| Status | pre-alpha · overall readiness **51 %** · 363 tests |
+| Status | pre-alpha · overall readiness **55 %** · 372 tests |
 | Platform | Windows · Python 3.13 · Qt 6 / PySide6 · OpenGL 3.3 core |
 | Front page | [README](https://github.com/Arkomiko/SFM_C2UI#readme) in 32 languages ([English](https://github.com/Arkomiko/SFM_C2UI/blob/main/GIT%26DOCK/README/EN-en.md)) |
 | Licence | [C2UI licence](https://github.com/Arkomiko/SFM_C2UI/blob/main/GIT%26DOCK/LICENSE/EN-en.md) — free for personal and non-commercial use |
