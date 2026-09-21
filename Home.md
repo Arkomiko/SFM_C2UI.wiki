@@ -1,8 +1,9 @@
 # C2UI — Custom to User Interface
 
 **The Source Filmmaker editor in a modern shell.** C2UI mounts an installed Source Filmmaker as a content
-library, reads its models, materials, textures, maps and sessions in their own formats, and edits and renders
-them with its own engine. `sfm.exe` is never launched, and everything a session round-trips byte for byte.
+library, reads its models, materials, textures, maps and sessions in their own formats, and edits them with its
+own engine. `sfm.exe` is never launched, and every session round-trips byte for byte. The viewport draws with an
+own OpenGL renderer whose picture is still far from SFM's — that is the work in progress.
 
 | | |
 |---|---|
