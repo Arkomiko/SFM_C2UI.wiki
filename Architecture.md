@@ -20,6 +20,7 @@ C2UI_SDK/
 │   ├── Code/           engine: animation, operators, faces, editing
 │   │   └── formats/    Valve readers: mdl vvd vtx vmt vtf dmx bsp
 │   └── dev-kit/        SDK slots (empty) and bridges to installations
+├── Launcher/           the launcher
 ├── App/                the editor: content library, renderer, window
 │   ├── Code/           content library, window, settings
 │   │   ├── render/     scene, OpenGL renderer, shaders, camera
@@ -28,7 +29,6 @@ C2UI_SDK/
 │   ├── User/           user data — never deleted
 │   └── Cache/          content index, shaders, thumbnails
 ├── Tools/              localisation, UI tooling, plugins (later)
-│   ├── Launcher/       the launcher
 │   ├── Market Load/    plugin marketplace client (later)
 │   ├── Localization/   authoring translations
 │   ├── NewPlugins/     authoring plugins

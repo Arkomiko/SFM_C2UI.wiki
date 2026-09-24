@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Architecture]]
 - [[Formats]]
+- [[Launcher]]
 - [[Readiness]]
 - [[Roadmap]]
 - [[Running and testing]]

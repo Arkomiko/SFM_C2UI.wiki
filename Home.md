@@ -7,7 +7,7 @@ own OpenGL renderer whose picture is still far from SFM's — that is the work i
 
 | | |
 |---|---|
-| Status | pre-alpha · overall readiness **55 %** · 372 tests |
+| Status | pre-alpha · overall readiness **60 %** · 381 tests |
 | Platform | Windows · Python 3.13 · Qt 6 / PySide6 · OpenGL 3.3 core |
 | Front page | [README](https://github.com/Arkomiko/SFM_C2UI#readme) in 32 languages ([English](https://github.com/Arkomiko/SFM_C2UI/blob/main/GIT%26DOCK/README/EN-en.md)) |
 | Licence | [C2UI licence](https://github.com/Arkomiko/SFM_C2UI/blob/main/GIT%26DOCK/LICENSE/EN-en.md) — free for personal and non-commercial use |
@@ -18,6 +18,7 @@ own OpenGL renderer whose picture is still far from SFM's — that is the work i
 - [[Formats]] — what each Valve format holds and how C2UI reads it: `.mdl` `.vvd` `.vtx` `.vmt` `.vtf` `.dmx` `.bsp`.
 - [[Readiness]] — every area with its percentage, what works and what does not yet.
 - [[Roadmap]] — milestones and the issues under them.
+- [[Launcher]] — the window the project starts from, its three buttons, and why it is Russian for now.
 - [[Running and testing]] — start the editor, run the tests, keyboard and camera.
 - [[Licence]] — the C2UI licence and the plugins & addons licence.
 
