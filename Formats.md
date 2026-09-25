@@ -14,14 +14,19 @@ A Source model is three files compiled together.
 | `.vvd` | Vertices: positions, normals, UVs, skin weights | Stored once for LOD 0; a fixup table says which runs each lower LOD keeps |
 | `.vtx` | Which vertices form which triangles, per LOD, in strips | Every offset is relative to the struct holding it; vertex indices are indirections into the mesh |
 
-`studio.py` zips the three together and rejects a mismatched set instead of drawing noise. Geometry is kept in flat
+The `.mdl` also carries a **skin table** — one row of texture indices per skin — which is what makes a BLU
+character blue rather than red; `Model.material_for(mesh, skin)` resolves it and the scene passes each game
+model's and static prop's skin through. `studio.py` zips the three files together and rejects a mismatched set
+instead of drawing noise. Geometry is kept in flat
 `array` buffers so the renderer hands them straight to a vertex buffer. 1 500 installed models load with 0 failures.
 
 ## Materials — `.vmt`
 
 A KeyValues file naming a shader and its parameters. Three things are resolved before the parameters mean
 anything: conditional blocks (`>=DX90`, `<DX90`, …), `patch` materials that include another and override keys,
-and `Proxies` (animated parameters). All 19 554 materials of a standard installation parse.
+and `Proxies` (animated parameters). A path that walks out of its folder (`/../../effects/invulnfx_red`, as the
+Spy's invulnerable skins are named) is collapsed the way the engine walks it, and one that climbs out of the
+content root is dropped. All 19 554 materials of a standard installation parse.
 
 ## Textures — `.vtf`
 

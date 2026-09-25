@@ -7,7 +7,7 @@ own OpenGL renderer whose picture is still far from SFM's — that is the work i
 
 | | |
 |---|---|
-| Status | pre-alpha · overall readiness **60 %** · 381 tests |
+| Status | pre-alpha · overall readiness **15 %** · 398 tests |
 | Platform | Windows · Python 3.13 · Qt 6 / PySide6 · OpenGL 3.3 core |
 | Front page | [README](https://github.com/Arkomiko/SFM_C2UI#readme) in 32 languages ([English](https://github.com/Arkomiko/SFM_C2UI/blob/main/GIT%26DOCK/README/EN-en.md)) |
 | Licence | [C2UI licence](https://github.com/Arkomiko/SFM_C2UI/blob/main/GIT%26DOCK/LICENSE/EN-en.md) — free for personal and non-commercial use |

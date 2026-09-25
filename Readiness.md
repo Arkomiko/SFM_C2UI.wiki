@@ -1,6 +1,6 @@
 # Readiness
 
-Overall readiness for a release: **60 %** (381 tests). Percentages are estimates against what
+Overall readiness for a release: **15 %** (398 tests). Percentages are estimates against what
 Source Filmmaker can do. The same numbers drive the README in every language and the issue for each area.
 
 | Area | Readiness | Status | Issue | What works · what does not yet |
