@@ -1,5 +1,9 @@
 # C2UI — Custom to User Interface
 
+> **Development is paused.** The repository stays open: the code, the documentation and the history are all
+> here, and everything described works as described. The readiness figures, the issues and the roadmap reflect
+> the state at the moment of the pause.
+
 **The Source Filmmaker editor in a modern shell.** C2UI mounts an installed Source Filmmaker as a content
 library, reads its models, materials, textures, maps and sessions in their own formats, and edits them with its
 own engine. `sfm.exe` is never launched, and every session round-trips byte for byte. The viewport draws with an
@@ -7,7 +11,7 @@ own OpenGL renderer whose picture is still far from SFM's — that is the work i
 
 | | |
 |---|---|
-| Status | pre-alpha · overall readiness **15 %** · 398 tests |
+| Status | **paused** · pre-alpha · overall readiness **15 %** · 398 tests |
 | Platform | Windows · Python 3.13 · Qt 6 / PySide6 · OpenGL 3.3 core |
 | Front page | [README](https://github.com/Arkomiko/SFM_C2UI#readme) in 32 languages ([English](https://github.com/Arkomiko/SFM_C2UI/blob/main/GIT%26DOCK/README/EN-en.md)) |
 | Licence | [C2UI licence](https://github.com/Arkomiko/SFM_C2UI/blob/main/GIT%26DOCK/LICENSE/EN-en.md) — free for personal and non-commercial use |
